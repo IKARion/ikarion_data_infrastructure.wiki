@@ -1,1 +1,2 @@
-Welcome to the ikarion_data_infrastructure wiki!
+* [General Architecture](General Architecture)
+* [Data Model](Data Model)
