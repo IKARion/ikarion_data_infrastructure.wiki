@@ -16,6 +16,7 @@ The user model contains aggregated log information about each user in a course. 
 **Example document**
 `
 {
+   _mandatory_
    uid: 'the identifier of a user'
    course: 'the identifier of a course'
    updated_at: 'date of the last update'
@@ -27,7 +28,7 @@ The user model contains aggregated log information about each user in a course. 
    _experimental:_
    _estimated time spend with the course_
    _lines of code changed (only if the course is integrated with a source code repository)_
-   _number of commits ''_
+   _number of file changed ''_
 `
 
 
