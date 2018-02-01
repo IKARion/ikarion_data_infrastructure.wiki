@@ -17,10 +17,15 @@ The user model contains aggregated log information about each user in a course. 
 `
 {
    uid: 'the identifier of a user'
+
    course: 'the identifier of a course'
+
    active_days: 'number of days with at least one course activity'
+
    resources_viewed: [{'resource 1':'#views'}, {'resource 2':'#views'}, ..., ... }]
+
    literature_viewed: [{'lit_resource 1':'#views'}, {'lit_resource 2':'#views'}, ..., ... }]
+
    forum_posts: [{'forum 1': #posts}, {'forum 2': #posts}, ...}]
    ...
    _experimental:_
