@@ -14,32 +14,64 @@ Information about assignment and course context are extracted from the xAPI stat
 The user model contains aggregated log information about each user in a course. These information can, for example, be made available to other apps for activity overview and monitoring of the activity of learners in a certain course.
 
 **Example document**
-`{`
-    `"uid": 'the identifier of a user',`
-    `"course": 'the identifier of a course',`
-    `"updated_at": 'date of the last update',`
-    `"active_days": ['day 1', 'day 2'],`
-    `"artifacts": {`
-        `"videos": {`
-            `"viewed": [{"id": "xapi_id", "name": "opt_name", "#views": 10}]`
-        `},`
-        `"literature": {`
-            `"viewed": [{"id": "xapi_id", "name": "opt_name", "#views": 10}]`
-        `},`
-        `"forum_posts": {`
-            `"viewed": [{"id": "xapi_id", "name": "opt_name", "#views": 10}],`
-            `"created": [{"id": "xapi_id", "name": "opt_name"}]`
-        `},`
-        `"quizzes": {`
-            `"taken": [{"id": "xapi_id", "name": "opt_name"}]`
-        `},`
-        `"wiki_articles": {`
-            `"viewed": [{"id": "xapi_id", "name": "opt_name", "#views": 10}],`
-            `"updated": [{"id": "xapi_id", "name": "opt_name"}]`
-        `}`
-    `}`
-`}`
+```json
+{
+    "uid": "user_id",
+    "course": "course_id",
+    "updated_at": "last_update_timestamp",
+    "active_days": [1, 2],
+    "artifacts": {
+        "videos": {
+            "viewed": [{
+                "id": "xapi_id",
+                "name": "opt_name",
+                "#views": 10
+            }]
+        },
+        "literature": {
+            "viewed": [{
+                "id": "xapi_id",
+                "name": "opt_name",
+                "#views": 10
+            }]
+        },
+        "forum_posts": {
+            "viewed": [{
+                "id": "xapi_id",
+                "name": "opt_name",
+                "#views": 10,
+                "forum": "forum_id"
+            }],
+            "created": [{
+                "id": "xapi_id",
+                "name": "opt_name"
+            }]
+        },
+        "quizzes": {
+            "taken": [{
+                "id": "xapi_id",
+                "name": "opt_name"
+            }]
+        },
+        "wiki_articles": {
+            "viewed": [{
+                "id": "xapi_id",
+                "name": "opt_name",
+                "#views": 10
+            }],
+            "updated": [{
+                "id": "xapi_id",
+                "name": "opt_name"
+            }]
+        }
+    }
+}
+```
 
+All activity concerning artifacts is stored under the artifact key.
+Distinct artifact types each have their own key (Ex.: videos, quizzes). Keys for the actions users can make in regards
+to the artifacts are present if they are possible for the specific artefact type. The structure of the
+example is one possible scenario for what information is present. It will be updated with more fields as appropriate.
 
 ## Group Statistics
 <a name="group_statistics"></a>
