@@ -14,22 +14,31 @@ Information about assignment and course context are extracted from the xAPI stat
 The user model contains aggregated log information about each user in a course. These information can, for example, be made available to other apps for activity overview and monitoring of the activity of learners in a certain course.
 
 **Example document**
-`
-{
-   _mandatory_
-   uid: 'the identifier of a user'
-   course: 'the identifier of a course'
-   updated_at: 'date of the last update'
-   active_days: ['day 1', 'day 2', ...]
-   resources_viewed: [{'resource 1':'#views'}, {'resource 2':'#views'}, ..., ... }]
-   literature_viewed: [{'lit_resource 1':'#views'}, {'lit_resource 2':'#views'}, ..., ... }]
-   forum_posts: [{'forum 1': #posts}, {'forum 2': #posts}, ...}]
-   ...
-   _experimental:_
-   _estimated time spend with the course_
-   _lines of code changed (only if the course is integrated with a source code repository)_
-   _number of file changed ''_
-`
+`{`
+    `"uid": 'the identifier of a user',`
+    `"course": 'the identifier of a course',`
+    `"updated_at": 'date of the last update',`
+    `"active_days": ['day 1', 'day 2'],`
+    `"artifacts": {`
+        `"videos": {`
+            `"viewed": [{"id": "xapi_id", "name": "opt_name", "#views": 10}]`
+        `},`
+        `"literature": {`
+            `"viewed": [{"id": "xapi_id", "name": "opt_name", "#views": 10}]`
+        `},`
+        `"forum_posts": {`
+            `"viewed": [{"id": "xapi_id", "name": "opt_name", "#views": 10}],`
+            `"created": [{"id": "xapi_id", "name": "opt_name"}]`
+        `},`
+        `"quizzes": {`
+            `"taken": [{"id": "xapi_id", "name": "opt_name"}]`
+        `},`
+        `"wiki_articles": {`
+            `"viewed": [{"id": "xapi_id", "name": "opt_name", "#views": 10}],`
+            `"updated": [{"id": "xapi_id", "name": "opt_name"}]`
+        `}`
+    `}`
+`}`
 
 
 ## Group Statistics
