@@ -97,7 +97,7 @@ The advanced models contain the result of the analysis performed periodically by
       "textChange": "produced text",
       "class": "corresponding activity classification",
 	  "content": "text content for activity"
-    }]
+    },...]
 } 
 ```
 "actionSequence" is a list that contains all activities by the group members. 
