@@ -79,7 +79,7 @@ example is one possible scenario for the given information. It will be updated w
 
 ## Advanced Models
 <a name="advanced_models"></a>
-The advanced models contain the result of the analysis performed periodically by the analytics component. One example is a group sequence, which contains basic group information such as group and course ID and all activities that the group performed during one group task. The activities can be pre-processed to contain classification information for each activity:
+The advanced models contain the results of the analysis performed periodically by the analytics component. One example is a group sequence, which contains basic group information such as group and course ID and all activities that the group performed during one group task. The activities can be pre-processed to contain classification information for each activity:
 ```json
 {
   "groupID": "group identifier",
