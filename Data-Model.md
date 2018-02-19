@@ -75,6 +75,7 @@ example is one possible scenario for the given information. It will be updated w
 
 ## Group Statistics
 <a name="group_statistics"></a>
+The group model contains aggregated log information about each group of users in a course. These information can, for example, be made available to other apps for activity overview and monitoring of the activity of groups of learners in a certain course.
 ```json
 {
     "groupid": "group_id",
