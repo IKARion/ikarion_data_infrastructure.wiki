@@ -82,22 +82,22 @@ example is one possible scenario for the given information. It will be updated w
 The advanced models contain the results of the analysis performed periodically by the analytics component. One example is a group sequence, which contains basic group information such as group and course ID and all activities that the group performed during one group task. The activities can be pre-processed to contain classification information for each activity:
 ```json
 {
-  "groupID": "group identifier",
-  "groupMembers": "all members of the group",
-  "courseID": "course identifier",
-  "modelUpdated": "timestamp for latest update (unix time)",
+  "group_id": "group identifier",
+  "group_members": "all members of the group",
+  "course_id": "course identifier",
+  "model_updated": "timestamp for latest update (unix time)",
   "cluster": "cluster affiliation",
-  "actionSequence": [{
+  "action_sequence": [{
       "user": "user identifier",
       "type": "place of activity (e.g. forum / etherpad/ ...)",
       "start": "timestamp for start of activity",
       "end": "timestamp for end of activity",
       "period": "day of activity counted from start of task",
       "duration": "duration of activity",
-      "textChange": "produced text",
+      "text_change": "produced text",
       "class": "corresponding activity classification",
 	  "content": "text content for activity"
     }]
 } 
 ```
-"actionSequence" is a list that contains all activities by the group members. 
+"action_sequence" is a list that contains all activities by the group members. 
