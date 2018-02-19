@@ -79,4 +79,27 @@ example is one possible scenario for the given information. It will be updated w
 
 ## Advanced Models
 <a name="advanced_models"></a>
-...
+The advanced models contain the result of the analysis performed periodically by the analytics component. One example is a group sequence, which contains basic group information such as group and course ID and all activities that the group performed during one group task. The activities can be pre-processed to contain classification information for each activity:
+
+{
+  "groupID": "group identifier",
+  "groupMembers": "all members of the group",
+  "courseID": "course identifier",
+  "modelUpdated": "timestamp for latest update (unix time)",
+  "cluster": "cluster affiliation",
+  "actionSequence": [
+    {
+      "user": "user identifier",
+      "type": "place of activity (e.g. forum / etherpad/ ...)",
+      "start": "timestamp for start of activity",
+      "end": "timestamp for end of activity",
+      "period": "day of activity counted from start of task",
+      "duration": "duration of activity",
+      "textChange": "produced text",
+      "class": "corresponding activity classification",
+	  "content": "text content for activity"
+    }
+  ]
+} 
+
+"actionSequence" is a list that contains all activities by the group members. 
