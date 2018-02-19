@@ -87,8 +87,7 @@ The advanced models contain the result of the analysis performed periodically by
   "courseID": "course identifier",
   "modelUpdated": "timestamp for latest update (unix time)",
   "cluster": "cluster affiliation",
-  "actionSequence": [
-    {
+  "actionSequence": [{
       "user": "user identifier",
       "type": "place of activity (e.g. forum / etherpad/ ...)",
       "start": "timestamp for start of activity",
@@ -98,8 +97,7 @@ The advanced models contain the result of the analysis performed periodically by
       "textChange": "produced text",
       "class": "corresponding activity classification",
 	  "content": "text content for activity"
-    }
-  ]
+    }]
 } 
 ```
 "actionSequence" is a list that contains all activities by the group members. 
