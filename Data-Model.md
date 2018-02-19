@@ -71,7 +71,7 @@ The user model contains aggregated log information about each user in a course. 
 All activity concerning the artifacts are stored under the artifact key.
 Distinct artifact types each have their own key (Ex.: videos, quizzes). Keys for the actions performed by users in regards
 to the artifacts are present if they are possible for the specific artefact type. The structure of the
-example is one possible scenario the given information. It will be updated with more fields as appropriate.
+example is one possible scenario for the given information. It will be updated with more fields as appropriate.
 
 ## Group Statistics
 <a name="group_statistics"></a>
