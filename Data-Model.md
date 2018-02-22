@@ -152,7 +152,7 @@ The advanced models contain the results of the analysis performed periodically b
       "duration": "duration of activity",
       "text_change": "produced text",
       "class": "corresponding activity classification",
-	  "content": "text content for activity"
+      "content": "text content for activity"
     }]
 } 
 ```
