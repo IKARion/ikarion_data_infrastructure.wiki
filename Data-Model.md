@@ -17,6 +17,7 @@ The user model contains aggregated log information about each user in a course. 
 ```json
 {
     "uid": "user_id",
+    "groupid": "group_id",
     "course": "course_id",
     "updated_at": "last_update_timestamp",
     "active_days": [1, 2],
