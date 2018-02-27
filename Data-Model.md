@@ -81,11 +81,12 @@ The group model contains aggregated log information about each group of users in
 {
     "groupid": "group_id",
     "course": "course_id",
-    "group_members"
+    "group_members": [user_id1, user_id2, ...],
     "updated_at": "last_update_timestamp",
     "concepts_used":"list of used concepts",
     "concept_coverage":"proportion covered to overall concepts",
     "text_length":"length of produced text",
+    "answer_latency_forum":123,
     "artifacts": {
         "videos": {
             "viewed": [{
