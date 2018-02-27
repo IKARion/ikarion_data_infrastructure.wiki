@@ -143,6 +143,7 @@ The advanced models contain the results of the analysis performed periodically b
   "group_id": "group identifier",
   "group_members": "all members of the group",
   "course_id": "course identifier",
+  "context_id" "reference to context object",
   "updated_at": "timestamp for latest update (unix time)",
   "cluster": "cluster affiliation",
   "action_sequence": [{
@@ -153,7 +154,7 @@ The advanced models contain the results of the analysis performed periodically b
       "period": "day of activity counted from start of task",
       "duration": "duration of activity",
       "produced_content": "produced text",
-      "content_measure": "i.e. bytes, #characters, #words, ..."
+      "content_measure": "i.e. bytes, #characters, #words, ...",
       "content": "text content for activity",
       "class": "corresponding activity classification"
     }]
