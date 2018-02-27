@@ -143,7 +143,7 @@ The advanced models contain the results of the analysis performed periodically b
   "group_id": "group identifier",
   "group_members": "all members of the group",
   "course_id": "course identifier",
-  "context_id" "reference to context object",
+  "context_id": "reference to context object",
   "updated_at": "timestamp for latest update (unix time)",
   "cluster": "cluster affiliation",
   "action_sequence": [{
