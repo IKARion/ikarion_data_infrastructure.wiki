@@ -152,7 +152,8 @@ The advanced models contain the results of the analysis performed periodically b
       "end": "timestamp for end of activity",
       "period": "day of activity counted from start of task",
       "duration": "duration of activity",
-      "text_change": "produced text",
+      "produced_content": "produced text",
+      "content_measure": "i.e. bytes, #characters, #words, ..."
       "content": "text content for activity",
       "class": "corresponding activity classification"
     }]
